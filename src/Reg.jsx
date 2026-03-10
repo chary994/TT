@@ -19,7 +19,7 @@ function Reg()
       {
         //  const res=await axios.post("http://localhost:8080/reg",data)
         const res = await axios.post(
-        "https://tt-backend-d1h4.onrender.com/register",
+        "https://tt-backend-d1h4.onrender.com/reg",
         data
       )
          alert(res.data)
